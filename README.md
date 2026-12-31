@@ -33,7 +33,7 @@ FastAPI  (/ask)
 ### 1. Clone & Configure
 
 ```bash
-git clone https://github.com/yourrepo/international-student-ai
+git clone https://github.com/dheeraj837/international-student-ai
 cd international-student-ai
 
 cp .env.example .env
